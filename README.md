@@ -3,7 +3,7 @@
 Deployed Application: https://sparkling-patience-production-c8d0.up.railway.app/login
 
 The database has already been seeded with demo data, so you can directly log in using the accounts below and explore the platform without any setup.
-- Admin: `Tushar` - `tushar@taskmanager.dev` password: `Tushar1234`
+- Admin: `Ritika` - `ritika@taskmanager.dev` password: `Ritika1234`
 - Manager: `Kunal` - `kunal@taskmanager.dev` password: `Kunal1234`
 - Member: `Shubham` - `shubham@taskmanager.dev` password: `Shubham1234`
 
